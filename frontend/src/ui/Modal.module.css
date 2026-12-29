@@ -1,0 +1,15 @@
+.dialog {
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  overflow: hidden;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  color: #302c29;
+  background: #fefefe;
+  box-shadow: 0 16px 48px #251b1929;
+}
+
+.dialog::backdrop { background: #27222061; }
+:global(html):has(.dialog[open]) { overflow: hidden; }

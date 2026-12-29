@@ -1,0 +1,52 @@
+.actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+
+.comments { height: 248px; overflow: auto; overscroll-behavior: contain; }
+.comments ul { display: grid; gap: 20px; padding: 0; list-style-type: none; }
+.author { margin-bottom: 8px; color: var(--accent); font-size: 14px; font-weight: 500; }
+.comment { overflow-wrap: anywhere; white-space: pre-wrap; }
+.empty, .actions p { color: #716761; }
+
+.form { display: grid; gap: 12px; }
+.form label { font-size: 17px; font-weight: 500; }
+.form textarea {
+  display: block;
+  width: 100%;
+  min-height: 102px;
+  padding: 12px 14px;
+  border: 1px solid #c9c9c9;
+  border-radius: 12px;
+  background: var(--surface-gray);
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  resize: none;
+}
+
+.form textarea:focus { border-color: #646464; outline: none; }
+.form textarea::placeholder { color: #686868; }
+.actions { min-height: 48px; }
+.actions p { font-size: 12px; }
+.submit {
+  flex: 0 0 auto;
+  width: min(164px, 46%);
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submit:not(:disabled):hover { background: #8d2e44; }
+.submit:disabled { opacity: .63; cursor: default; }
+.error { color: #9c293e; font-size: 14px; }
+
+.submit:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 700px) {
+  .comments { height: auto; max-height: 180px; }
+}

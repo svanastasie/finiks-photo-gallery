@@ -1,0 +1,489 @@
+{
+  "columns": [
+    [
+      {
+        "file": "img_0469.webp",
+        "alt": "Финик выглядывает из картонной коробки",
+        "width": 1050,
+        "height": 990,
+        "tileHeight": 309,
+        "categories": [
+          "box"
+        ]
+      },
+      {
+        "file": "img_2467.webp",
+        "alt": "Финик на ступеньке у стены",
+        "width": 840,
+        "height": 1050,
+        "tileHeight": 400
+      },
+      {
+        "file": "img_2686.webp",
+        "alt": "Финик потягивается лёжа",
+        "width": 788,
+        "height": 1050,
+        "tileHeight": 384
+      },
+      {
+        "file": "dsc01378.webp",
+        "alt": "Финик под ветвями ёлки",
+        "width": 1050,
+        "height": 788,
+        "categories": [
+          "childhood"
+        ]
+      },
+      {
+        "file": "dsc01704.webp",
+        "alt": "Портрет Финика на фоне травы",
+        "width": 1050,
+        "height": 788
+      },
+      {
+        "file": "img_0731.webp",
+        "alt": "Финик рядом с жёлтой коробкой",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "box"
+        ]
+      },
+      {
+        "file": "img_1370.webp",
+        "alt": "Финик сидит у окна",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_1586.webp",
+        "alt": "Финик дремлет рядом с ноутбуком",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "sleep",
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_2307.webp",
+        "alt": "Финик лежит на боку",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_2448.webp",
+        "alt": "Финик выглядывает из коробки",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "box"
+        ]
+      },
+      {
+        "file": "img_3011.webp",
+        "alt": "Финик отдыхает, поджав лапы",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_3590.webp",
+        "alt": "Финик с белыми лапками на диване",
+        "width": 1050,
+        "height": 700
+      },
+      {
+        "file": "img_3662.webp",
+        "alt": "Финик в складках одеяла",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_4029.webp",
+        "alt": "Финик лежит на плитке на боку",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_4297.webp",
+        "alt": "Финик сидит среди бумаг",
+        "width": 788,
+        "height": 1050,
+        "categories": [
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_5053.webp",
+        "alt": "Финик свернулся клубочком на кресле",
+        "width": 700,
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_6728.webp",
+        "alt": "Финик сидит на картонной коробке",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "box"
+        ]
+      },
+      {
+        "file": "img_7546.webp",
+        "alt": "Финик выглядывает через прямоугольное отверстие",
+        "width": 840,
+        "height": 1050
+      },
+      {
+        "file": "img_7842.webp",
+        "alt": "Финик лежит на коленях",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "legs.webp",
+        "alt": "Финик рядом с ногами на крыльце",
+        "width": 750,
+        "height": 1050
+      }
+    ],
+    [
+      {
+        "file": "img_1140.webp",
+        "alt": "Финик на фоне голубого неба",
+        "width": 788,
+        "height": 1050,
+        "tileHeight": 405
+      },
+      {
+        "file": "img_8795.webp",
+        "alt": "Портрет Финика на подоконнике",
+        "width": 787,
+        "height": 1050,
+        "tileHeight": 389
+      },
+      {
+        "file": "img_4506.webp",
+        "alt": "Финик уснул на клавиатуре ноутбука",
+        "width": 1050,
+        "height": 788,
+        "tileHeight": 251,
+        "categories": [
+          "sleep",
+          "scholar"
+        ]
+      },
+      {
+        "file": "dsc00963.webp",
+        "alt": "Финик у окна на балконе",
+        "width": 1050,
+        "height": 788,
+        "categories": [
+          "childhood"
+        ]
+      },
+      {
+        "file": "dsc01691.webp",
+        "alt": "Финик в высокой траве",
+        "width": 1050,
+        "height": 788
+      },
+      {
+        "file": "fqs-2026-04-26-104155.097.webp",
+        "alt": "Финик спит в плетёной лежанке",
+        "width": 788,
+        "height": 1050,
+        "categories": [
+          "sleep",
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_1274.webp",
+        "alt": "Финик выглядывает из-за двери",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_1388.webp",
+        "alt": "Финик в бумажном пакете",
+        "width": 788,
+        "height": 1050
+      },
+      {
+        "file": "img_20160727_164641.webp",
+        "alt": "Котёнок Финик спит",
+        "width": 1050,
+        "height": 788,
+        "categories": [
+          "sleep",
+          "childhood"
+        ]
+      },
+      {
+        "file": "img_2330.webp",
+        "alt": "Финик рядом с клавиатурой",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_2845.webp",
+        "alt": "Финик отдыхает",
+        "width": 788,
+        "height": 1050
+      },
+      {
+        "file": "img_3296.webp",
+        "alt": "Финик выглядывает из тени",
+        "width": 788,
+        "height": 1050
+      },
+      {
+        "file": "img_3594.webp",
+        "alt": "Финик спит на пледе",
+        "width": 788,
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_3740.webp",
+        "alt": "Финик спит на светлом покрывале",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_4147.webp",
+        "alt": "Портрет Финика на синем фоне",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_4764.webp",
+        "alt": "Финик смотрит вверх",
+        "width": 700,
+        "height": 1050
+      },
+      {
+        "file": "img_6336.webp",
+        "alt": "Финик уснул на стопке бумаг",
+        "width": 788,
+        "height": 1050,
+        "categories": [
+          "sleep",
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_6945.webp",
+        "alt": "Финик смотрит в окно",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_7897.webp",
+        "alt": "Финик на руках у окна",
+        "width": 788,
+        "height": 1050
+      },
+      {
+        "file": "photo_3_2026-09-20_00-20-23.webp",
+        "alt": "Финик смотрит в камеру снизу",
+        "width": 1050,
+        "height": 788
+      },
+      {
+        "file": "photo_4_2026-09-20_00-20-23.webp",
+        "alt": "Глаз Финика крупным планом",
+        "width": 1050,
+        "height": 788
+      }
+    ],
+    [
+      {
+        "file": "window.webp",
+        "alt": "Финик дремлет на подоконнике",
+        "width": 1050,
+        "height": 591,
+        "tileHeight": 229,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_1477.webp",
+        "alt": "Финик лежит на высокой полке",
+        "width": 840,
+        "height": 1050,
+        "tileHeight": 341
+      },
+      {
+        "file": "dsc00827.webp",
+        "alt": "Финик лежит на диване",
+        "width": 1050,
+        "height": 788,
+        "categories": [
+          "childhood"
+        ]
+      },
+      {
+        "file": "dsc00949.webp",
+        "alt": "Финик на узорчатом пледе",
+        "width": 1050,
+        "height": 788,
+        "categories": [
+          "childhood"
+        ]
+      },
+      {
+        "file": "dsc01470.webp",
+        "alt": "Финик среди веток",
+        "width": 1050,
+        "height": 788,
+        "categories": [
+          "childhood"
+        ]
+      },
+      {
+        "file": "dsc01912.webp",
+        "alt": "Финик в переноске",
+        "width": 1050,
+        "height": 788
+      },
+      {
+        "file": "img_1198.webp",
+        "alt": "Финик выглядывает из сумки",
+        "width": 840,
+        "height": 1050
+      },
+      {
+        "file": "img_1336.webp",
+        "alt": "Финик свернулся клубочком",
+        "width": 788,
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_1514.webp",
+        "alt": "Финик выглядывает из-под покрывала",
+        "width": 1050,
+        "height": 1050
+      },
+      {
+        "file": "img_1679.webp",
+        "alt": "Финик в красной коробке",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "box"
+        ]
+      },
+      {
+        "file": "img_2411.webp",
+        "alt": "Финик выглядывает из укрытия",
+        "width": 1050,
+        "height": 788
+      },
+      {
+        "file": "img_2471.webp",
+        "alt": "Финик смотрит со ступеньки вниз",
+        "width": 840,
+        "height": 1050
+      },
+      {
+        "file": "img_3127.webp",
+        "alt": "Финик заглядывает за угол",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_3593.webp",
+        "alt": "Финик положил голову на лапку",
+        "width": 1050,
+        "height": 700
+      },
+      {
+        "file": "img_3696.webp",
+        "alt": "Финик спит в коробке",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "sleep",
+          "box"
+        ]
+      },
+      {
+        "file": "img_4044.webp",
+        "alt": "Финик среди игрушек",
+        "width": 1050,
+        "height": 1050
+      },
+      {
+        "file": "img_4501.webp",
+        "alt": "Финик дремлет у шторы",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_5592.webp",
+        "alt": "Финик рядом с новогодней ёлкой",
+        "width": 788,
+        "height": 1050,
+        "categories": [
+          "scholar"
+        ]
+      },
+      {
+        "file": "img_5945.webp",
+        "alt": "Финик у окна рядом с букетом",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_6760.webp",
+        "alt": "Финик спит, уткнувшись носом в ткань",
+        "width": 787,
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
+      },
+      {
+        "file": "img_7764.webp",
+        "alt": "Финик среди цветов",
+        "width": 787,
+        "height": 1050
+      },
+      {
+        "file": "img_8258.webp",
+        "alt": "Портрет Финика с настороженным взглядом",
+        "width": 787,
+        "height": 1050
+      }
+    ]
+  ]
+}
