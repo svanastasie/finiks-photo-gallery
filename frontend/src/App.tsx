@@ -25,6 +25,7 @@ export default function App() {
     <div className={styles.page}>
       <header className={styles.header}>
         <p className={styles.brand}>meowments</p>
+        <p className={styles.about}>О котике</p>
       </header>
 
       <main className={styles.main}>
