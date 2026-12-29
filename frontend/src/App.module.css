@@ -1,0 +1,129 @@
+.page {
+  --accent: #a93852;
+  --tile-gap: 12px;
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  width: min(100%, 1440px);
+  margin-inline: auto;
+  padding: 24px clamp(20px, 4.444vw, 64px) 18px;
+}
+
+.header, .footer { width: 100%; }
+.header {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+}
+
+.brand {
+  font-size: 24px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.main {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.hero, .intro {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.hero { gap: 20px; }
+.intro { gap: 10px; }
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.55px;
+}
+
+.intro h1 {
+  color: var(--accent);
+  font: 400 clamp(36px, 5.5vw, 50px)/1.2 Gogol, Georgia, serif;
+  text-wrap: balance;
+}
+
+.description, .count { font-size: 18px; }
+.count {
+  padding: 9px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 80px;
+  font-weight: 500;
+}
+
+.gallery {
+  display: grid;
+  gap: var(--tile-gap);
+  width: min(100%, 1092px);
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.categories li {
+  padding: 9px 16px;
+  border-radius: 80px;
+  white-space: nowrap;
+}
+
+.currentCategory { color: #fff; background: #302c29; }
+
+.masonry {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--tile-gap);
+}
+
+.column {
+  display: grid;
+  gap: var(--tile-gap);
+}
+
+.tile {
+  aspect-ratio: var(--tile-ratio);
+  background-color: var(--tile-color);
+  border-radius: 16px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  min-height: 22px;
+  gap: 8px 20px;
+  font-size: 16px;
+}
+
+.versions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px .55em;
+}
+
+@media (max-width: 640px) {
+  .page { padding-top: 16px; }
+  .description, .count { font-size: 16px; }
+  .categories { gap: 4px; }
+  .categories li { padding-inline: 10px; }
+  .masonry { display: block; columns: 2; column-gap: var(--tile-gap); }
+  .column { display: contents; }
+  .tile { break-inside: avoid; margin-bottom: var(--tile-gap); }
+  .footer { font-size: 13px; }
+}
