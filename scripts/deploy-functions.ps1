@@ -40,7 +40,7 @@ try {
     Invoke-CheckedCommand -Executable 'yc' -ArgumentList @(
         'serverless', 'function', 'version', 'create',
         '--folder-id', $FolderId, '--function-id', $FunctionId, '--service-account-id', $ServiceAccountId,
-        '--runtime', 'python313', '--entrypoint', $entrypoint, '--source-path', $archive,
+        '--runtime', 'python312', '--entrypoint', $entrypoint, '--source-path', $archive,
         '--memory', '512MB', '--execution-timeout', '30s',
         '--metadata-options', 'gce-http-endpoint=enabled',
         '--description', "Meowments $Target $Version", '--environment', ($environment -join ',')
