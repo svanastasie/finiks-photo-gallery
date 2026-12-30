@@ -15,6 +15,8 @@ def open_database() -> Iterator[ydb.QuerySessionPool]:
         from ydb.iam import MetadataUrlCredentials
 
         credentials = MetadataUrlCredentials()
+    elif auth_mode == "token":
+        credentials = ydb.AccessTokenCredentials(os.environ["YDB_IAM_TOKEN"])
     elif auth_mode == "anonymous":
         credentials = None
     else:
