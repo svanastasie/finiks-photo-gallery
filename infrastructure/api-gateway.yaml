@@ -1,0 +1,100 @@
+openapi: 3.0.0
+info:
+  title: Meowments
+  version: 0.1.0
+
+# Substitute the four placeholders before using this specification in Yandex Cloud.
+x-yc-apigateway:
+  service_account_id: GATEWAY_SERVICE_ACCOUNT_ID
+
+paths:
+  /:
+    get:
+      operationId: index
+      responses:
+        '200':
+          description: Gallery HTML
+      x-yc-apigateway-integration:
+        type: object_storage
+        bucket: FRONTEND_BUCKET_NAME
+        object: index.html
+  /assets/{key+}:
+    get:
+      operationId: frontendAssets
+      parameters:
+        - $ref: '#/components/parameters/ObjectKey'
+      responses:
+        '200':
+          description: Frontend asset
+      x-yc-apigateway-integration:
+        type: object_storage
+        bucket: FRONTEND_BUCKET_NAME
+        object: 'assets/{key}'
+  /font-licenses/{key+}:
+    get:
+      operationId: fontLicenses
+      parameters:
+        - $ref: '#/components/parameters/ObjectKey'
+      responses:
+        '200':
+          description: Font license
+      x-yc-apigateway-integration:
+        type: object_storage
+        bucket: FRONTEND_BUCKET_NAME
+        object: 'font-licenses/{key}'
+  /gallery/{key+}:
+    get:
+      operationId: galleryObjects
+      parameters:
+        - $ref: '#/components/parameters/ObjectKey'
+      responses:
+        '200':
+          description: Gallery manifest or photo
+      x-yc-apigateway-integration:
+        type: object_storage
+        bucket: GALLERY_BUCKET_NAME
+        object: '{key}'
+  /api/version:
+    get:
+      operationId: backendVersion
+      responses:
+        default:
+          description: Replica response
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: ROUTER_FUNCTION_ID
+        payload_format_version: '1.0'
+  /api/photos/{photo_id}/comments:
+    parameters:
+      - name: photo_id
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      operationId: listComments
+      responses:
+        default:
+          description: Replica response
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: ROUTER_FUNCTION_ID
+        payload_format_version: '1.0'
+    post:
+      operationId: addComment
+      responses:
+        default:
+          description: Replica response
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: ROUTER_FUNCTION_ID
+        payload_format_version: '1.0'
+
+components:
+  parameters:
+    ObjectKey:
+      name: key
+      in: path
+      required: true
+      schema:
+        type: string

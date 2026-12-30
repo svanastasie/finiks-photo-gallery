@@ -1,0 +1,7 @@
+**
+!backend/
+!backend/requirements.txt
+!backend/main.py
+!backend/comments.py
+!backend/database.py
+!backend/container_app.py

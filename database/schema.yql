@@ -1,0 +1,18 @@
+CREATE TABLE IF NOT EXISTS photos (
+    photo_id Utf8 NOT NULL,
+    PRIMARY KEY (photo_id)
+);
+
+CREATE TABLE IF NOT EXISTS comments (
+    photo_id Utf8 NOT NULL,
+    comment_id Utf8 NOT NULL,
+    text Utf8 NOT NULL,
+    created_at Timestamp NOT NULL,
+    PRIMARY KEY (photo_id, comment_id)
+);
+
+CREATE TABLE IF NOT EXISTS routing_state (
+    routing_key Utf8 NOT NULL,
+    counter Uint64 NOT NULL,
+    PRIMARY KEY (routing_key)
+);
