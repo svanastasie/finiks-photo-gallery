@@ -8,7 +8,8 @@
         "height": 990,
         "tileHeight": 309,
         "categories": [
-          "box"
+          "box",
+          "funny"
         ]
       },
       {
@@ -16,14 +17,21 @@
         "alt": "Финик на ступеньке у стены",
         "width": 840,
         "height": 1050,
-        "tileHeight": 400
+        "tileHeight": 400,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "img_2686.webp",
         "alt": "Финик потягивается лёжа",
         "width": 788,
         "height": 1050,
-        "tileHeight": 384
+        "tileHeight": 384,
+        "categories": [
+          "sleep",
+          "funny"
+        ]
       },
       {
         "file": "dsc01378.webp",
@@ -38,7 +46,10 @@
         "file": "dsc01704.webp",
         "alt": "Портрет Финика на фоне травы",
         "width": 1050,
-        "height": 788
+        "height": 788,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "img_0731.webp",
@@ -46,7 +57,8 @@
         "width": 787,
         "height": 1050,
         "categories": [
-          "box"
+          "box",
+          "funny"
         ]
       },
       {
@@ -70,9 +82,14 @@
       },
       {
         "file": "img_2307.webp",
-        "alt": "Финик лежит на боку",
+        "alt": "Финик свернулся клубком в коробке",
         "width": 787,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "box",
+          "funny",
+          "sleep"
+        ]
       },
       {
         "file": "img_2448.webp",
@@ -80,7 +97,8 @@
         "width": 787,
         "height": 1050,
         "categories": [
-          "box"
+          "box",
+          "funny"
         ]
       },
       {
@@ -96,7 +114,10 @@
         "file": "img_3590.webp",
         "alt": "Финик с белыми лапками на диване",
         "width": 1050,
-        "height": 700
+        "height": 700,
+        "categories": [
+          "sleep"
+        ]
       },
       {
         "file": "img_3662.webp",
@@ -108,7 +129,10 @@
         "file": "img_4029.webp",
         "alt": "Финик лежит на плитке на боку",
         "width": 787,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "sleep"
+        ]
       },
       {
         "file": "img_4297.webp",
@@ -139,15 +163,18 @@
       },
       {
         "file": "img_7546.webp",
-        "alt": "Финик выглядывает через прямоугольное отверстие",
+        "alt": "Финик через видоискатель",
         "width": 840,
         "height": 1050
       },
       {
         "file": "img_7842.webp",
-        "alt": "Финик лежит на коленях",
+        "alt": "Финик лежит на шортах",
         "width": 787,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "legs.webp",
@@ -195,7 +222,10 @@
         "file": "dsc01691.webp",
         "alt": "Финик в высокой траве",
         "width": 1050,
-        "height": 788
+        "height": 788,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "fqs-2026-04-26-104155.097.webp",
@@ -209,7 +239,7 @@
       },
       {
         "file": "img_1274.webp",
-        "alt": "Финик выглядывает из-за двери",
+        "alt": "Финик и матан",
         "width": 787,
         "height": 1050,
         "categories": [
@@ -220,7 +250,11 @@
         "file": "img_1388.webp",
         "alt": "Финик в бумажном пакете",
         "width": 788,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny",
+          "box"
+        ]
       },
       {
         "file": "img_20160727_164641.webp",
@@ -238,20 +272,28 @@
         "width": 787,
         "height": 1050,
         "categories": [
-          "scholar"
+          "scholar",
+          "sleep"
         ]
       },
       {
         "file": "img_2845.webp",
         "alt": "Финик отдыхает",
         "width": 788,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny",
+          "sleep"
+        ]
       },
       {
         "file": "img_3296.webp",
         "alt": "Финик выглядывает из тени",
         "width": 788,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "img_3594.webp",
@@ -264,18 +306,22 @@
       },
       {
         "file": "img_3740.webp",
-        "alt": "Финик спит на светлом покрывале",
+        "alt": "Финик спит в коробке на светлой бумаге",
         "width": 787,
         "height": 1050,
         "categories": [
-          "sleep"
+          "sleep",
+          "box"
         ]
       },
       {
         "file": "img_4147.webp",
         "alt": "Портрет Финика на синем фоне",
         "width": 787,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "img_4764.webp",
@@ -309,13 +355,19 @@
         "file": "photo_3_2026-09-20_00-20-23.webp",
         "alt": "Финик смотрит в камеру снизу",
         "width": 1050,
-        "height": 788
+        "height": 788,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "photo_4_2026-09-20_00-20-23.webp",
         "alt": "Глаз Финика крупным планом",
         "width": 1050,
-        "height": 788
+        "height": 788,
+        "categories": [
+          "funny"
+        ]
       }
     ],
     [
@@ -356,24 +408,29 @@
       },
       {
         "file": "dsc01470.webp",
-        "alt": "Финик среди веток",
+        "alt": "Финик на диване",
         "width": 1050,
-        "height": 788,
-        "categories": [
-          "childhood"
-        ]
+        "height": 788
       },
       {
         "file": "dsc01912.webp",
         "alt": "Финик в переноске",
         "width": 1050,
-        "height": 788
+        "height": 788,
+        "categories": [
+          "funny",
+          "sleep"
+        ]
       },
       {
         "file": "img_1198.webp",
         "alt": "Финик выглядывает из сумки",
         "width": 840,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "box",
+          "funny"
+        ]
       },
       {
         "file": "img_1336.webp",
@@ -396,32 +453,47 @@
         "width": 787,
         "height": 1050,
         "categories": [
-          "box"
+          "box",
+          "funny"
         ]
       },
       {
         "file": "img_2411.webp",
-        "alt": "Финик выглядывает из укрытия",
+        "alt": "Финик выглядывает из пакета",
         "width": 1050,
-        "height": 788
+        "height": 788,
+        "categories": [
+          "box"
+        ]
       },
       {
         "file": "img_2471.webp",
         "alt": "Финик смотрит со ступеньки вниз",
         "width": 840,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "img_3127.webp",
-        "alt": "Финик заглядывает за угол",
+        "alt": "Финик положил голову на край коробки",
         "width": 787,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "box",
+          "sleep",
+          "funny"
+        ]
       },
       {
         "file": "img_3593.webp",
         "alt": "Финик положил голову на лапку",
         "width": 1050,
-        "height": 700
+        "height": 700,
+        "categories": [
+          "sleep"
+        ]
       },
       {
         "file": "img_3696.webp",
@@ -435,9 +507,12 @@
       },
       {
         "file": "img_4044.webp",
-        "alt": "Финик среди игрушек",
+        "alt": "Финик среди прищепок",
         "width": 1050,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "funny"
+        ]
       },
       {
         "file": "img_4501.webp",
@@ -480,9 +555,12 @@
       },
       {
         "file": "img_8258.webp",
-        "alt": "Портрет Финика с настороженным взглядом",
+        "alt": "Финик в картонной коробке смотрит в сторону",
         "width": 787,
-        "height": 1050
+        "height": 1050,
+        "categories": [
+          "box"
+        ]
       }
     ]
   ]

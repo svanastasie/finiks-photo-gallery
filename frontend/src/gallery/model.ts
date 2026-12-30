@@ -4,6 +4,7 @@ export const galleryFilters = [
   { id: 'childhood', label: 'Детство' },
   { id: 'box', label: 'С коробкой' },
   { id: 'scholar', label: 'Кот учёный' },
+  { id: 'funny', label: 'Смешное' },
 ] as const
 
 export type GalleryFilter = typeof galleryFilters[number]['id']
